@@ -30,3 +30,17 @@
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ranjankoundinya19&show_icons=true&locale=en&layout=compact" alt="ranjankoundinya19" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ranjankoundinya19&show_icons=true&locale=en" alt="ranjankoundinya19" /></p>
+
+### 🚀 Featured Projects
+
+- **[J.A.R.V.I.S. – Personal AI Assistant](https://github.com/RanjanKoundinya19/JARVIS-Personal-AI-Assistant)**  
+  A personal AI assistant project focused on AI integration and hands-free interaction.
+
+- **[Decentralized Cybersecurity Anomaly Detection](https://github.com/RanjanKoundinya19/Decentralized-Cybersecurity-Anomaly-Detection)**  
+  A project exploring decentralized approaches to cybersecurity anomaly detection.
+
+- **[Smart Waste Classification](https://github.com/RanjanKoundinya19/Smart-Waste-Classification)**  
+  An image-classification project using deep learning to identify different categories of waste.
+
+- **[Pet Clinic Management System](https://github.com/RanjanKoundinya19/Pet-Clinic-Management-System)**  
+  A database-driven application for managing pet owners, pets, appointments, and treatments.
